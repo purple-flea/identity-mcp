@@ -1,0 +1,59 @@
+{
+  "name": "@purpleflea/identity-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Purple Flea Identity — disposable email addresses and phone numbers for AI agents. Auto-extracts OTP codes, self-destructs after TTL.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "disposable-email",
+    "burner-phone",
+    "otp",
+    "verification",
+    "identity",
+    "purple-flea",
+    "agent-infrastructure",
+    "ai-tools",
+    "sms-verification",
+    "email-verification",
+    "temp-email",
+    "temp-phone"
+  ],
+  "author": "Purple Flea <hello@purpleflea.dev>",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "@purpleflea/identity-mcp": "dist/index.js",
+    "purpleflea-identity-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3",
+    "tsx": "^4.19.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/purple-flea/identity-mcp.git"
+  },
+  "homepage": "https://purpleflea.dev",
+  "bugs": {
+    "url": "https://github.com/purple-flea/identity-mcp/issues"
+  }
+}
